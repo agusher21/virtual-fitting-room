@@ -6,7 +6,7 @@ in under 30 seconds — powered by the [Clothsy](https://clothsy.ai) AI try-on A
 Entry for **HackTheFashion Global'26** (Devpost, $10,000), **Try-On Commerce** track.
 Deadline 1 Jan 2027 05:00 WIB · Judging 1–8 Jan 2027.
 
-**Live demo:** _(Vercel link goes here after deploy)_
+**Live demo:** https://cobabaju.vercel.app
 **Video:** _(YouTube demo link goes here after recording)_
 
 ## What it does
