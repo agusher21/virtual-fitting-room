@@ -7,7 +7,7 @@ Entry for **HackTheFashion Global'26** (Devpost, $10,000), **Try-On Commerce** t
 Deadline 1 Jan 2027 05:00 WIB · Judging 1–8 Jan 2027.
 
 **Live demo:** https://cobabaju.vercel.app
-**Video:** _(YouTube demo link goes here after recording)_
+**Video:** https://www.youtube.com/watch?v=8AcfK02TB2w
 
 ## What it does
 
