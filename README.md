@@ -1,4 +1,4 @@
-# CobaBaju — AI Virtual Try-On
+# Virtual Fitting Room — AI Virtual Try-On
 
 One-screen virtual try-on: upload your photo, pick an outfit, tap **Try it on**, and see yourself wearing it
 in under 30 seconds — powered by the [Clothsy](https://clothsy.ai) AI try-on API.
@@ -23,7 +23,7 @@ Deadline 1 Jan 2027 05:00 WIB · Judging 1–8 Jan 2027.
 
 ## More than a thin wrapper
 
-A raw API call gives you one image. CobaBaju adds the product around it: the one-screen flow, the
+A raw API call gives you one image. Virtual Fitting Room adds the product around it: the one-screen flow, the
 before/after comparison, the 3-outfit compare tray, the 3D preview, the consent gate, privacy blurring, and
 demo mode — built for shoppers deciding before they buy.
 

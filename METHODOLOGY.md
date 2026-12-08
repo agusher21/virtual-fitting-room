@@ -1,4 +1,4 @@
-# Methodology — CobaBaju
+# Methodology — Virtual Fitting Room
 
 HackTheFashion Global'26 · Try-On Commerce track · Solo entry (Toni Suherman, team "Banzai").
 
@@ -9,7 +9,7 @@ Online shoppers cannot tell how a garment will look on them. Size charts and mod
 
 ## Solution
 
-CobaBaju is a one-screen virtual try-on. Upload your photo, pick a garment, tap Try it on, and see yourself
+Virtual Fitting Room is a one-screen virtual try-on. Upload your photo, pick a garment, tap Try it on, and see yourself
 wearing it in under 30 seconds — then compare up to three outfits and spin a 3D preview of the look.
 
 ## How the Clothsy API is used (core of the entry)
@@ -26,7 +26,7 @@ Clothsy is not a garnish here; every try-on in the app is a real Clothsy render:
 Verified live on 6 Dec 2026 (first try-on: black tee → white tee in 33 s, face/background untouched) and
 again on 8 Dec 2026 (three catalog outfits on the demo photo — see README for try-on IDs).
 
-## What CobaBaju adds beyond one API call
+## What Virtual Fitting Room adds beyond one API call
 
 - One-screen flow with no sign-up and no paywall.
 - Before/after slider + 3-outfit compare tray (the shopping decision, not just an image).

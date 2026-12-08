@@ -226,7 +226,7 @@ export default function Home() {
       <header className="topbar">
         <div>
           <div className="brand">
-            Coba<span>Baju</span>
+            Virtual <span>Fitting Room</span>
           </div>
           <div className="tagline">AI virtual try-on · HackTheFashion Global&apos;26 · Try-On Commerce</div>
         </div>
@@ -240,7 +240,7 @@ export default function Home() {
       <section className="hero">
         <h1>See yourself in it before you buy it.</h1>
         <p>
-          Upload your photo, pick an outfit, tap Try it on — CobaBaju shows you wearing it in under 30 seconds,
+          Upload your photo, pick an outfit, tap Try it on — Virtual Fitting Room shows you wearing it in under 30 seconds,
           powered by the Clothsy AI try-on API. Compare up to three outfits side by side, then spin the 3D
           preview to see the look from every angle.
         </p>
@@ -456,7 +456,7 @@ export default function Home() {
         <div className="card">
           <h3>More than a wrapper</h3>
           <p>
-            CobaBaju adds what a raw API call does not: a one-screen flow with no sign-up, a before/after
+            Virtual Fitting Room adds what a raw API call does not: a one-screen flow with no sign-up, a before/after
             comparison, a 3-outfit compare tray, a 3D outfit preview, a consent gate, and privacy blurring for
             bystanders — built for shoppers deciding before they buy.
           </p>
@@ -472,7 +472,7 @@ export default function Home() {
       </section>
 
       <footer className="footer">
-        CobaBaju · HackTheFashion Global&apos;26 · Try-On Commerce track · Built with the Clothsy AI virtual
+        Virtual Fitting Room · HackTheFashion Global&apos;26 · Try-On Commerce track · Built with the Clothsy AI virtual
         try-on API · All try-on images are AI-generated · Garment photos: catalogue samples for demonstration ·
         Photos are of consenting adults only.
       </footer>
